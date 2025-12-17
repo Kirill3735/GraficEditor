@@ -1,0 +1,91 @@
+<Window x:Class="GraficEditor.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Векторный графический редактор"
+        Height="600" Width="900"
+        Loaded="OnWindowLoaded">
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <DockPanel Grid.Row="0">
+            <Menu DockPanel.Dock="Top">
+                <MenuItem Header="Файл">
+                    <MenuItem Header="Сохранить проект"
+                              Click="OnSaveProjectClicked" />
+                    <MenuItem Header="Загрузить проект"
+                              Click="OnLoadProjectClicked" />
+                </MenuItem>
+            </Menu>
+
+            <StackPanel Orientation="Horizontal"
+                        Margin="5"
+                        VerticalAlignment="Center">
+                <TextBlock Text="Режим:" Margin="0,0,5,0"
+                           VerticalAlignment="Center" />
+
+                <Button x:Name="btnSelect" Content="Выбор" Margin="0,0,5,0"
+                        Click="OnSelectToolClicked" />
+
+                <Button x:Name="btnRectangle" Content="Прямоугольник" Margin="0,0,5,0"
+                        Click="OnRectangleToolClicked" />
+                <Button x:Name="btnEllipse" Content="Эллипс" Margin="0,0,5,0"
+                        Click="OnEllipseToolClicked" />
+                <Button x:Name="btnLine" Content="Линия" Margin="0,0,5,0"
+                        Click="OnLineToolClicked" />
+                <Button x:Name="btnPolygon" Content="Многоугольник" Margin="0,0,15,0"
+                        Click="OnPolygonToolClicked" />
+
+                <TextBlock Text="Обводка:" Margin="0,0,5,0"
+                           VerticalAlignment="Center" />
+                <ComboBox x:Name="cbStrokeColor" Width="130" Margin="0,0,10,0"
+                          SelectionChanged="OnStrokeColorSelectionChanged" />
+
+                <TextBlock Text="Заливка:" Margin="0,0,5,0"
+                           VerticalAlignment="Center" />
+                <ComboBox x:Name="cbFillColor" Width="130"
+                          SelectionChanged="OnFillColorSelectionChanged" />
+
+                <Button x:Name="btnIncreaseSize" Content="Увеличить фигуру" Margin="15,0,5,0"
+                        Click="OnIncreaseSizeClicked" />
+                <Button x:Name="btnDecreaseSize" Content="Уменьшить фигуру" Margin="0,0,5,0"
+                        Click="OnDecreaseSizeClicked" />
+                <Button x:Name="btnDelete" Content="Удалить фигуру" Margin="0,0,5,0"
+                        Click="OnDeleteClicked" />
+
+                <Button x:Name="btnUndo" Content="Отменить" Margin="0,0,5,0"
+                        Click="OnUndoClicked" />
+            </StackPanel>
+        </DockPanel>
+
+        <Grid x:Name="viewHost"
+              Grid.Row="1"
+              Background="#FFE6E6E6"
+              ClipToBounds="True"
+              SizeChanged="OnViewHostSizeChanged"
+              PreviewMouseLeftButtonDown="OnViewHostPreviewLeftDown"
+              PreviewMouseMove="OnViewHostPreviewMouseMove"
+              PreviewMouseLeftButtonUp="OnViewHostPreviewLeftUp"
+              PreviewMouseRightButtonDown="OnViewHostPreviewRightDown"
+              PreviewMouseRightButtonUp="OnViewHostPreviewRightUp"
+              PreviewMouseWheel="OnViewHostPreviewMouseWheel">
+
+            <Canvas x:Name="drawCanvas"
+                    Width="1600" Height="1200"
+                    VerticalAlignment="Top"
+                    HorizontalAlignment="Left"
+                    Background="White"
+                    ClipToBounds="True">
+                <Canvas.RenderTransform>
+                    <TransformGroup>
+                        <ScaleTransform x:Name="canvasScaleTransform" ScaleX="1" ScaleY="1" />
+                        <TranslateTransform x:Name="canvasTranslateTransform" X="0" Y="0" />
+                    </TransformGroup>
+                </Canvas.RenderTransform>
+            </Canvas>
+        </Grid>
+    </Grid>
+</Window>

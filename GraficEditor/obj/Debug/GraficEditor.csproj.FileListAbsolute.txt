@@ -1,0 +1,15 @@
+C:\Users\kk637\source\repos\GraficEditor\bin\Debug\GraficEditor.exe.config
+C:\Users\kk637\source\repos\GraficEditor\bin\Debug\GraficEditor.exe
+C:\Users\kk637\source\repos\GraficEditor\bin\Debug\GraficEditor.pdb
+C:\Users\kk637\source\repos\GraficEditor\obj\Debug\GraficEditor.csproj.AssemblyReference.cache
+C:\Users\kk637\source\repos\GraficEditor\obj\Debug\MainWindow.baml
+C:\Users\kk637\source\repos\GraficEditor\obj\Debug\MainWindow.g.cs
+C:\Users\kk637\source\repos\GraficEditor\obj\Debug\App.g.cs
+C:\Users\kk637\source\repos\GraficEditor\obj\Debug\GraficEditor_MarkupCompile.cache
+C:\Users\kk637\source\repos\GraficEditor\obj\Debug\GraficEditor.g.resources
+C:\Users\kk637\source\repos\GraficEditor\obj\Debug\GraficEditor.Properties.Resources.resources
+C:\Users\kk637\source\repos\GraficEditor\obj\Debug\GraficEditor.csproj.GenerateResource.cache
+C:\Users\kk637\source\repos\GraficEditor\obj\Debug\GraficEditor.csproj.CoreCompileInputs.cache
+C:\Users\kk637\source\repos\GraficEditor\obj\Debug\GraficEditor.exe
+C:\Users\kk637\source\repos\GraficEditor\obj\Debug\GraficEditor.pdb
+C:\Users\kk637\source\repos\GraficEditor\obj\Debug\GraficEditor.exe.config
